@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Se usar estes laboratórios, cite o livro."
+title: "Investimentos em Cripto com Inteligência: laboratórios em Python"
+type: software
+authors:
+  - family-names: Lemos
+    given-names: Flávio
+    website: "https://flaviolemoscmt.com"
+repository-code: "https://github.com/traderbrasil/livro-bitcoin-na-veia"
+url: "https://www.traderbrasil.com/bitcoin-na-veia/"
+keywords:
+  - bitcoin
+  - criptoativos
+  - python
+  - jupyter
+  - google colab
+preferred-citation:
+  type: book
+  title: "Investimentos em Cripto com Inteligência"
+  authors:
+    - family-names: Lemos
+      given-names: Flávio
+      website: "https://flaviolemoscmt.com"
+  publisher:
+    name: "Trader Brasil Editora"
+  url: "https://www.traderbrasil.com/livros/bitcoin-na-veia/"
