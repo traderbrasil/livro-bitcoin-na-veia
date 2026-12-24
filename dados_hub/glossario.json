@@ -27,6 +27,15 @@
   ]
  },
  {
+  "termo": "aporte mensal",
+  "variante": "",
+  "definicao": "compra de um valor fixo todo mês, chamada em inglês de dollar-cost averaging (DCA)",
+  "onde": "Capítulo 18",
+  "links": [
+   "cap-18"
+  ]
+ },
+ {
   "termo": "ataque de 51%",
   "variante": "",
   "definicao": "controle de mais da metade da força de mineração de uma rede, que permite reverter as próprias transações",
@@ -284,6 +293,15 @@
   "links": [
    "cap-6",
    "cap-10"
+  ]
+ },
+ {
+  "termo": "MED",
+  "variante": "",
+  "definicao": "Mecanismo Especial de Devolução, o caminho do Pix para tentar recuperar o dinheiro em caso de fraude",
+  "onde": "Capítulo 16",
+  "links": [
+   "cap-16"
   ]
  },
  {
